@@ -1,0 +1,124 @@
+body {
+  background: #0b0b0b;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+.dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.dashboard-nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.dashboard-nav button {
+  background: #121212;
+  color: #4ade80;
+  border: 1px solid #4ade80;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dashboard-nav button:hover {
+  background: #4ade80;
+  color: black;
+}
+
+.dashboard-card {
+  background: #141414;
+  border: 1px solid #222;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.dashboard-card h1 {
+  margin-top: 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background: #222;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #22c55e,
+    #4ade80
+  );
+  transition: 0.3s;
+}
+
+.food-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.food-row {
+  display: flex;
+  gap: 12px;
+}
+
+.food-row input {
+  flex: 1;
+}
+
+input {
+  background: #0d0d0d;
+  color: white;
+  border: 1px solid #2a2a2a;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+.add-food-btn {
+  width: 180px;
+  background: #22c55e;
+  color: black;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+  align-self: center;
+}
+
+.add-food-btn:hover {
+  transform: translateY(-2px);
+  background: #4ade80;
+}
+
+.food-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #252525;
+}
+
+.food-item:last-child {
+  border-bottom: none;
+}
+
+.food-item span:last-child {
+  color: #4ade80;
+  font-weight: 600;
+}
